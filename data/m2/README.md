@@ -30,3 +30,4 @@ script reads the archives directly, without extracting them, sends no request an
 | `performance_samples.csv.gz` | RAM samples over time of those runs |
 | `tables.csv` | `tables.json` of each range and of the merged tables |
 | `bbl.csv` | results of `fetch_bbl.py` (when the range has `bbl_log.csv`) |
+| `handtyped_papers.csv`, `handtyped_check.csv`, `handtyped_summary.json` | the experiment on reference lists typed by hand (Chapter 14, Section 6): counts per paper, the check by hand of 60 entries, the totals. Written from the output of the code repository's `src/handtyped_refs.py` (see its `docs/m2_handtyped_refs.md`), not by `export_report_data_m2.py`, which leaves them in place |
