@@ -42,7 +42,7 @@ Tram,bibtex_year_completeness_percent,98.8215,%,selected_discovered_papers,parse
 Tram,bibtex_doi_completeness_percent,37.5766,%,selected_discovered_papers,parsed_json,
 Tram,bibtex_journal_completeness_percent,93.738,%,selected_discovered_papers,parsed_json,
 Tram,bibtex_url_completeness_percent,54.7304,%,selected_discovered_papers,parsed_json,
-Tram,mean_parse_seconds_per_paper,0.598,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
+Tram,mean_parse_seconds_per_paper,0.468,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
 Tram,parsing_time_logged_papers,5000,count,selected_discovered_papers,parse_manifest,
 Tram,validation_pass_checks,106456,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
 Tram,validation_warn_checks,1702,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
@@ -56,7 +56,7 @@ Tram,validation_warn_gathering_problems,901,count,selected_discovered_papers,val
 Tram,validation_warn_nonstandard_leaf_kinds,673,count,selected_discovered_papers,validation_report_m2.csv,
 Tram,elements_parquet_bytes,124087863,bytes,selected_data_root,parquet_files,Measured on disk; may contain more papers than a --limit selection
 Tram,hierarchy_parquet_bytes,9945398,bytes,selected_data_root,parquet_files,Measured on disk; may contain more papers than a --limit selection
-Tram,bibtex_parquet_bytes,21986100,bytes,selected_data_root,parquet_files,Measured on disk; may contain more papers than a --limit selection
+Tram,bibtex_parquet_bytes,21986092,bytes,selected_data_root,parquet_files,Measured on disk; may contain more papers than a --limit selection
 Thu,discovered_papers_selected,5000,count,selected_discovered_papers,M1_manifest_or_corpus,Not the full assigned ID range; unavailable papers may be excluded by M1 discovery
 Thu,m1_manifest_entries,5000,count,selected_discovered_papers,M1_manifest,May include unsuccessful/non-existent assigned IDs; not necessarily all assigned IDs
 Thu,papers_with_output,5000,count,selected_discovered_papers,parsed_json,
@@ -100,7 +100,7 @@ Thu,bibtex_year_completeness_percent,98.7744,%,selected_discovered_papers,parsed
 Thu,bibtex_doi_completeness_percent,42.1299,%,selected_discovered_papers,parsed_json,
 Thu,bibtex_journal_completeness_percent,93.8061,%,selected_discovered_papers,parsed_json,
 Thu,bibtex_url_completeness_percent,58.793,%,selected_discovered_papers,parsed_json,
-Thu,mean_parse_seconds_per_paper,0.672,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
+Thu,mean_parse_seconds_per_paper,0.503,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
 Thu,parsing_time_logged_papers,5000,count,selected_discovered_papers,parse_manifest,
 Thu,validation_pass_checks,107106,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
 Thu,validation_warn_checks,1699,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
@@ -158,7 +158,7 @@ Phat,bibtex_year_completeness_percent,98.9209,%,selected_discovered_papers,parse
 Phat,bibtex_doi_completeness_percent,39.0298,%,selected_discovered_papers,parsed_json,
 Phat,bibtex_journal_completeness_percent,93.5046,%,selected_discovered_papers,parsed_json,
 Phat,bibtex_url_completeness_percent,55.6268,%,selected_discovered_papers,parsed_json,
-Phat,mean_parse_seconds_per_paper,0.683,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
+Phat,mean_parse_seconds_per_paper,0.485,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
 Phat,parsing_time_logged_papers,5000,count,selected_discovered_papers,parse_manifest,
 Phat,validation_pass_checks,106528,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
 Phat,validation_warn_checks,1668,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
@@ -216,7 +216,7 @@ Bao,bibtex_year_completeness_percent,98.9746,%,selected_discovered_papers,parsed
 Bao,bibtex_doi_completeness_percent,37.7583,%,selected_discovered_papers,parsed_json,
 Bao,bibtex_journal_completeness_percent,93.7854,%,selected_discovered_papers,parsed_json,
 Bao,bibtex_url_completeness_percent,56.7931,%,selected_discovered_papers,parsed_json,
-Bao,mean_parse_seconds_per_paper,0.566,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
+Bao,mean_parse_seconds_per_paper,0.439,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
 Bao,parsing_time_logged_papers,5000,count,selected_discovered_papers,parse_manifest,
 Bao,validation_pass_checks,103195,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
 Bao,validation_warn_checks,1409,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
@@ -274,7 +274,7 @@ Quan,bibtex_year_completeness_percent,99.09,%,selected_discovered_papers,parsed_
 Quan,bibtex_doi_completeness_percent,34.5912,%,selected_discovered_papers,parsed_json,
 Quan,bibtex_journal_completeness_percent,93.5306,%,selected_discovered_papers,parsed_json,
 Quan,bibtex_url_completeness_percent,55.233,%,selected_discovered_papers,parsed_json,
-Quan,mean_parse_seconds_per_paper,0.585,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
+Quan,mean_parse_seconds_per_paper,0.477,seconds,selected_discovered_papers,parse_manifest,Per-paper worker time; NOT end-to-end wall time under multiprocessing
 Quan,parsing_time_logged_papers,5000,count,selected_discovered_papers,parse_manifest,
 Quan,validation_pass_checks,103314,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
 Quan,validation_warn_checks,1337,count,selected_discovered_papers,validation_report_m2.csv,"Count of CHECK RECORDS, not count of publications"
