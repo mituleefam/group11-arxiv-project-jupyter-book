@@ -5,16 +5,18 @@ aggregated tables (counts, sizes, statuses, timings), no sentences, formulas or 
 is committed to the book repository. Without `meta.json`, the Milestone 2 chapters still build and say there is no
 data yet.
 
-Regenerate it with the code repository's script, once `src/notebooks/m2_benchmark_colab.ipynb` has run its sections 8–11 (all
-five ranges parsed, validated, counted and merged). On Colab, with Google Drive mounted:
+Regenerate it with the code repository's script once all five ranges are parsed, validated and counted and their
+tables are merged (sections 3.1–3.2 of the code repository's README):
 
 ```bash
-python src/export_report_data_m2.py --results /content/drive/MyDrive/g11_m2_benchmark \
-    --out <book repository>/data/m2
+python src/export_report_data_m2.py R1=DIR_1 R2=DIR_2 R3=DIR_3 R4=DIR_4 R5=DIR_5 \
+    --merged MERGED --out <book repository>/data/m2
 ```
 
-`--results` is the notebook's result folder (`RESULT_DRIVE`): one `<range>_m2.tar.gz` per range and `_merged/`. The
-script reads the archives directly, without extracting them, sends no request and changes nothing in the results.
+Each range is given as `NAME=PATH`, where `PATH` is the range's data folder or a `<range>_m2.tar.gz` archive of it, in
+the order of the book; `MERGED` holds the merged tables with `group_report/` and `export_logs/`. (`--results FOLDER`
+instead reads one `<range>_m2.tar.gz` per range and `_merged/` from a single folder.) The script reads archives
+directly, without extracting them, sends no request and changes nothing in the results.
 
 | File | Content |
 | :--- | :--- |
